@@ -46,7 +46,17 @@ The project applies time-series modelling techniques to evaluate historical tren
 
 ##  Data Analysis
 
-### 4. Superstore Sales Analysis
+### 4.Transaction Anomaly Review: Identifying Suspicious Banking Activity
+
+Financial institutions process large volumes of transactions, making it difficult for analysts to manually identify unusual activity. This project analyses transaction logs to identify anomalous behavioural patterns that may warrant further investigation.
+
+**Tools:** Python · Pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook · MySql · PowerBi
+
+[View Project →](https://github.com/nicole-kutswa/Transaction-Anomaly-Review-Identifying-Suspicious-Banking-Activity)
+
+---
+
+### 5. Superstore Sales Analysis
 
 An exploratory data analysis project investigating sales performance, profitability, products, and customer segments to identify patterns and business insights.
 
@@ -56,7 +66,7 @@ An exploratory data analysis project investigating sales performance, profitabil
 
 ---
 
-### 5. Customer Churn Analysis
+### 6. Customer Churn Analysis
 
 A descriptive and exploratory analysis investigating factors influencing customer churn and identifying patterns within customer behaviour.
 
@@ -68,7 +78,7 @@ The project demonstrates the process of cleaning, exploring, analysing, and visu
 
 ---
 
-### 6. Nairobi Real Estate Analysis
+### 7. Nairobi Real Estate Analysis
 
 An exploratory analysis of Nairobi's real estate market, examining property characteristics, prices, and market patterns to generate insights into the factors associated with property values.
 
