@@ -64,9 +64,18 @@ An exploratory data analysis project investigating sales performance, profitabil
 
 [View Project →](https://github.com/nicole-kutswa/Superstore-Sales-Data-Analysis)
 
+### 6. Kenyas Public Debt Trends between 1999 to 2021
+
+This project analyzes Kenya's public debt trends between 1999 and 2021, with a focus on understanding how total debt changed over time, how the composition of debt evolved between domestic and external borrowing, and which periods experienced the largest increases.
+**Tools:** Python · Pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
+
+[View Project →](https://github.com/nicole-kutswa/Kenyas-Domestic-and-External-Debt-Analysis-1999-2021-)
+
+
+
 ---
 
-### 6. Customer Churn Analysis
+### 7. Customer Churn Analysis
 
 A descriptive and exploratory analysis investigating factors influencing customer churn and identifying patterns within customer behaviour.
 
@@ -78,7 +87,7 @@ The project demonstrates the process of cleaning, exploring, analysing, and visu
 
 ---
 
-### 7. Nairobi Real Estate Analysis
+### 8. Nairobi Real Estate Analysis
 
 An exploratory analysis of Nairobi's real estate market, examining property characteristics, prices, and market patterns to generate insights into the factors associated with property values.
 
